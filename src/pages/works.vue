@@ -59,7 +59,7 @@ export default {
         {
           title: 'slack emoji meister',
           image:
-            'https://lh3.googleusercontent.com/BRD3N_8nPTM3OGKPoJ1haKyHo8KvCnAJImAT9h7Q7CfeIQg8QkMc5URj-aouYImlMIhmxqcPMVI=w640-h400-e365',
+            '/images/slack-emoji-meister.png',
           tags: ['oss-maintenance', 'typescript', 'chrome-extention'],
           comment:
             'It is a Chrome extension that you can register as slack emoji by right clicking on the image in the browser',
