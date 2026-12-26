@@ -98,8 +98,7 @@ export default {
             '/images/memori.png',
           tags: ['nuxt.js', 'SEO', 'Web accessibility'],
           comment:
-            'I\'ve created a landing page at the request from "Memori", a wedding memory service.',
-          url: 'https://memoriwedding.com/'
+            'I\'ve created a landing page at the request from "Memori", a wedding memory service.'
         },
         {
           title: 'event-to-twitter-list',

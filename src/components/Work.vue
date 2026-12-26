@@ -4,11 +4,11 @@
   >
     <div class="section columns is-variable">
       <div class="column is-half">
-        <a :href="url">
+        <component :is="url ? 'a' : 'div'" :href="url">
           <figure class="image is-4by3">
             <img :src="image" class="has-background-white" alt="Placeholder image">
           </figure>
-        </a>
+        </component>
       </div>
       <div class="column is-half">
         <p class="title is-2">
@@ -43,9 +43,10 @@ export default {
       type: Array,
       required: true
     },
+    // 公開先がなくなった作品は url を省略する（画像にリンクを付けない）
     url: {
       type: String,
-      required: true
+      default: undefined
     }
   }
 }
