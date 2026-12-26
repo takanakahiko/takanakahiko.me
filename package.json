@@ -29,7 +29,10 @@
       "glob": "^14.0.2"
     },
     "readdir-glob": {
-      "minimatch": "^11.0.5"
+      "minimatch": "^11.0.10"
+    },
+    "@mapbox/node-pre-gyp": {
+      "tar": "^8.0.2"
     }
   }
 }
