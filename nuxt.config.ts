@@ -71,5 +71,11 @@ export default defineNuxtConfig({
   //   },
   // },
 
+  // GitHub Pages で公開しているアプリへの転送（過去のツイートなどに takanakahiko.me の URL が残っているため）
+  routeRules: {
+    '/n-kusagayu': { redirect: { to: 'https://takanakahiko.github.io/n-kusagayu/', statusCode: 302 } },
+    '/kanji-of-the-year': { redirect: { to: 'https://takanakahiko.github.io/kanji-of-the-year/', statusCode: 302 } },
+  },
+
   compatibilityDate: '2025-01-01',
 })
