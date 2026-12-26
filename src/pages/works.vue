@@ -59,7 +59,7 @@ export default {
         {
           title: 'slack emoji meister',
           image:
-            'https://lh3.googleusercontent.com/BRD3N_8nPTM3OGKPoJ1haKyHo8KvCnAJImAT9h7Q7CfeIQg8QkMc5URj-aouYImlMIhmxqcPMVI=w640-h400-e365',
+            '/images/slack-emoji-meister.png',
           tags: ['oss-maintenance', 'typescript', 'chrome-extention'],
           comment:
             'It is a Chrome extension that you can register as slack emoji by right clicking on the image in the browser',
@@ -81,7 +81,7 @@ export default {
           tags: ['nuxt.js', 'Bing Image Search API', 'heroku'],
           comment:
             'Suggest colors from keyword.',
-          url: 'https://kotoba-palette.herokuapp.com/'
+          url: 'https://kotonoha-palette.takanakahiko.me'
         },
         {
           title: 'web-demo-suit',
@@ -98,8 +98,7 @@ export default {
             '/images/memori.png',
           tags: ['nuxt.js', 'SEO', 'Web accessibility'],
           comment:
-            'I\'ve created a landing page at the request from "Memori", a wedding memory service.',
-          url: 'https://memoriwedding.com/'
+            'I\'ve created a landing page at the request from "Memori", a wedding memory service.'
         },
         {
           title: 'event-to-twitter-list',
@@ -108,7 +107,7 @@ export default {
           tags: ['nuxt.js', 'Twitter API', 'heroku'],
           comment:
             'You can create a Twitter list that summarizes event participants.',
-          url: 'https://event-to-twitter-list.herokuapp.com/'
+          url: 'https://github.com/takanakahiko/event-to-twitter-list'
         },
         {
           title: 'sao-clasp',

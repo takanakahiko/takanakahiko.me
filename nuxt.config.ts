@@ -22,13 +22,7 @@ export default defineNuxtConfig({
         { name: 'twitter:card', content: 'summary' },
         { name: 'twitter:site', content: '@takanakahiko' }
       ],
-      link: [{ rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }],
-      script: [
-        {
-          src:
-            'https://cdn.polyfill.io/v2/polyfill.min.js?features=IntersectionObserver,IntersectionObserverEntry'
-        }
-      ]
+      link: [{ rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }]
     },
   },
 
@@ -75,6 +69,8 @@ export default defineNuxtConfig({
   routeRules: {
     '/n-kusagayu': { redirect: { to: 'https://takanakahiko.github.io/n-kusagayu/', statusCode: 302 } },
     '/kanji-of-the-year': { redirect: { to: 'https://takanakahiko.github.io/kanji-of-the-year/', statusCode: 302 } },
+    '/MovieOnWallpaper': { redirect: { to: 'https://takanakahiko.github.io/MovieOnWallpaper/', statusCode: 302 } },
+    '/SocialityFilter': { redirect: { to: 'https://takanakahiko.github.io/SocialityFilter/', statusCode: 302 } },
   },
 
   compatibilityDate: '2025-01-01',
