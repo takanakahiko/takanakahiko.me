@@ -81,7 +81,7 @@ export default {
           tags: ['nuxt.js', 'Bing Image Search API', 'heroku'],
           comment:
             'Suggest colors from keyword.',
-          url: 'https://kotoba-palette.herokuapp.com/'
+          url: 'https://kotonoha-palette.takanakahiko.me'
         },
         {
           title: 'web-demo-suit',
@@ -108,7 +108,7 @@ export default {
           tags: ['nuxt.js', 'Twitter API', 'heroku'],
           comment:
             'You can create a Twitter list that summarizes event participants.',
-          url: 'https://event-to-twitter-list.herokuapp.com/'
+          url: 'https://github.com/takanakahiko/event-to-twitter-list'
         },
         {
           title: 'sao-clasp',
